@@ -7,6 +7,11 @@ Analyser and the Cowork Reporter with one product. It runs as self-hosted contai
 in your own Azure subscription. You control storage and the analysis deployment that receives
 user prompts.
 
+> **Attribution.** This repository is a fork of [Loryan Strant](https://github.com/loryanstrant)'s
+> [Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights).
+> The original work is © Loryan Strant under the [MIT License](LICENSE). Changes in this fork
+> build on his work.
+
 > Community project, MIT-licensed. Not covered by a Microsoft support agreement.
 
 > **Docker-first public preview candidate (0.1.4).** The approved scope is bounded
@@ -458,6 +463,12 @@ Give it a day to collect, then check these five things.
   reporting data at all. No role grants response retention.
 - Get privacy or works-council approval before go-live. The full detail is in
   [docs/implementation/07-privacy-and-data.md](docs/implementation/07-privacy-and-data.md).
+
+## Acknowledgements
+
+This project is a fork of [Loryan Strant](https://github.com/loryanstrant)'s
+[Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights).
+The original work is © Loryan Strant under the MIT License; changes in this fork build on his work.
 
 ## License
 
